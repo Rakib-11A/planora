@@ -1,0 +1,36 @@
+Planora demo video (target 5–10 minutes) — shot list
+===============================================
+
+Record with backend (API) and frontend running; use a clean browser profile or incognito where helpful.
+
+1. User registration
+   - Open register page, create a new user (note email if verification is required in your env).
+
+2. Login
+   - Log out if needed, sign in as that user (or a seeded user).
+
+3. Create event
+   - Dashboard / My events → Create event; fill title, future date/time, venue, description; save at least one public free and one paid or private example if time allows.
+
+4. Public free event join
+   - Open Events, pick a public free event, use Join; confirm approved / success state.
+
+5. Paid event payment
+   - Join a paid event (pending), open payment block, start mock/gateway checkout, verify payment in app.
+
+6. Private event join request
+   - As another user (or same user on private event you do not own), request to join a private event; show pending.
+
+7. Host approval process
+   - As organizer: My events → Edit event → Participants table: approve / reject; optional ban flow.
+
+8. Dashboard features
+   - Walk workspace sidebar: Dashboard, My events, Invitations, My reviews, Participations, Payments, Profile, Notifications, Settings.
+
+9. Admin moderation
+   - Log in as admin: Featured event (set/clear), Users (ban/unban), Events (delete), Reviews (delete).
+
+10. Event reviews
+   - After approved participation: leave a review on event page; edit/delete within window; optional My reviews page.
+
+Cross-cuts to mention briefly: Events page filters + search; invitation Pay & accept → event ?pay=1 scroll to payment.
